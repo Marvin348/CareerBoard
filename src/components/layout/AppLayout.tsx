@@ -3,14 +3,16 @@ import Header from "./Header";
 
 const AppLayout = () => {
   return (
-    <div className="max-w-[1400px] mx-auto px-8">
-      <div className="pt-4">
+    <div>
+      <div className="py-4 border-b">
         <Header />
       </div>
-      <div className="font-bold">SIDEBAR</div>
-      <main>
-        <Outlet />
-      </main>
+      <div className="max-w-[1300px] mx-auto px-8">
+        <div className="font-bold">SIDEBAR</div>
+        <main>
+          <Outlet />
+        </main>
+      </div>
     </div>
   );
 };

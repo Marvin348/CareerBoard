@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ArrowLeft } from "lucide-react";
-import { useEffect } from "react";
 
 type PaginationProps = {
   currentPage: number;

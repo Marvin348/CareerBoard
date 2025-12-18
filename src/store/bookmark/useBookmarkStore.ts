@@ -21,6 +21,6 @@ export const useBookmarkStore = create<BookmarkState>()(
         });
       },
     }),
-    { name: "bookmaek", partialize: (state) => ({ bookmark: state.bookmark }) }
+    { name: "bookmark", partialize: (state) => ({ bookmark: state.bookmark }) }
   )
 );

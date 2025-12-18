@@ -1,6 +1,5 @@
 import type { Job } from "@/api/jobs";
 import JobCard from "@/components/job/JobCard";
-import { useBookmarkStore } from "@/store/bookmark/useBookmarkStore";
 
 type JobListProps = {
   jobs: Job[];
@@ -8,10 +7,7 @@ type JobListProps = {
 };
 
 const JobList = ({ jobs, searchParams }: JobListProps) => {
-  const bookmark = useBookmarkStore((state) => state.bookmark);
-  const toggleBookmark = useBookmarkStore((state) => state.toggleBookmark);
 
-  console.log(bookmark);
 
   if (jobs.length === 0) {
     return (
@@ -28,10 +24,9 @@ const JobList = ({ jobs, searchParams }: JobListProps) => {
     <div className="grid grid-cols-1 gap-6">
       {jobs?.map((job) => (
         <JobCard
-          key={job.slug}
+          key={job.id}
+          variant="list"
           job={job}
-          bookmark={() => toggleBookmark(job.slug)}
-          isBookmarked={bookmark.includes(job.slug)}
         />
       ))}
     </div>

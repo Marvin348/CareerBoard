@@ -2,27 +2,44 @@ import { Building2, Bookmark, ChevronsRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Job } from "@/api/jobs";
 import { Link } from "react-router-dom";
+import { useBookmarkStore } from "@/store/bookmark/useBookmarkStore";
+useBookmarkStore;
 
 type JobCardProps = {
   job: Job;
-  bookmark: () => void;
-  isBookmarked: boolean;
+  variant: "list" | "details";
 };
 
-const JobCard = ({ job, bookmark, isBookmarked }: JobCardProps) => {
+const JobCard = ({ job, variant }: JobCardProps) => {
+  const { bookmark, toggleBookmark } = useBookmarkStore();
+  const isBookmarked = bookmark.includes(job.id);
+  const { slug, id, title, location } = job;
+
+  const bookmarkLabel = isBookmarked ? "Gemerkt" : "Job merken";
+
   return (
-    <article className="flex justify-between gap-4 border rounded-md p-2 hover:border-gray-400">
+    <article
+      className={`flex justify-between gap-4 rounded-xl p-4 hover:border-gray-400 ${
+        variant === "details" ? "" : "border"
+      }`}
+    >
       <div className="flex items-center justify-center size-14 bg-gray-100 rounded-md shrink-0 ">
         <Building2 className="size-7 text-gray-600" />
       </div>
 
-      <Link to={`/job-details/${job.slug}`} className="flex-1 min-w-0">
+      <Link to={`/job-details/${slug}`} className="flex-1 min-w-0">
         {/* <div className="flex-1 min-w-0"> */}
-        <p className="font-bold line-clamp-2">{job.title}</p>
-        <h3 className="flex items-center gap-2 text-sm font-medium text-wrap">
-          {job.company_name}
+        <h3
+          className={`font-bold line-clamp-3 ${
+            variant === "details" ? "text-2xl" : ""
+          }`}
+        >
+          {title}
         </h3>
-        <div className="text-sm">{job.location}</div>
+        <p className="flex items-center gap-2 text-sm font-medium text-wrap">
+          {job.company_name}
+        </p>
+        <div className="text-sm">{location}</div>
 
         {job.tags.length > 0 && (
           <div className="flex flex-wrap items-center gap-2 my-2">
@@ -36,20 +53,26 @@ const JobCard = ({ job, bookmark, isBookmarked }: JobCardProps) => {
             ))}
           </div>
         )}
-        <p className="flex items-center gap-1 text-sm mt-2">
-          <ChevronsRight className="text-blue-800 size-5 " /> Schnellbewerbung
-        </p>
+
+        {variant === "list" && (
+          <p className="flex items-center gap-1 text-sm mt-2">
+            <ChevronsRight className="text-blue-800 size-5 " /> Schnellbewerbung
+          </p>
+        )}
+
         {/* </div> */}
       </Link>
 
       <Button
-        onClick={bookmark}
-        size="icon-sm"
+        onClick={() => toggleBookmark(id)}
         variant="outline"
-        className={`shrink-0 ${
+        className={`shrink-0 rounded-full ${
           isBookmarked ? "bg-custom hover:bg-custom/95 border-transparent" : ""
         }`}
       >
+        <div className={`hidden md:block ${isBookmarked && "text-white"}`}>
+          {bookmarkLabel}
+        </div>
         <Bookmark className={`${isBookmarked ? "text-white" : ""}`} />
       </Button>
     </article>

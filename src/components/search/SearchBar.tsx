@@ -1,9 +1,9 @@
-import { Button } from "../ui/button";
+import { Button } from "@/components/ui/button";
 import { MapPin, Search, X } from "lucide-react";
 import { useState } from "react";
 import { useSearchStore } from "@/store/search/useSearchStore";
 
-const SearchBar = ({}) => {
+const SearchBar = () => {
   const [jobInput, setJobInput] = useState<string>("");
   const [locationInput, setLocationInput] = useState<string>("");
 
@@ -23,7 +23,7 @@ const SearchBar = ({}) => {
         />
         <input
           type="text"
-          className="border border-gray-600 rounded-md w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
+          className="border border-gray-600 rounded-full w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
           outline-none"
           placeholder="Jobtitel, Firma oder Keywords"
           value={jobInput}
@@ -47,7 +47,7 @@ const SearchBar = ({}) => {
         />
         <input
           type="text"
-          className="border border-gray-600 rounded-md w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
+          className="border border-gray-600 rounded-full w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
           outline-none"
           placeholder="Standort"
           value={locationInput}
@@ -64,7 +64,7 @@ const SearchBar = ({}) => {
         )}
       </div>
 
-      <Button type="submit" className="w-full bg-custom hover:bg-custom/95">
+      <Button type="submit" className="w-full rounded-full bg-custom hover:bg-custom/95">
         Jobs finden
       </Button>
     </form>

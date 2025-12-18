@@ -10,7 +10,6 @@ import { useEffect } from "react";
 
 const SearchPage = () => {
   const searchParams = useSearchStore((state) => state.searchParams);
-  const serSearchParams = useSearchStore((state) => state.setSearchParams)
 
   const { data, isLoading, error } = useQuery({
     queryKey: ["jobs"],
