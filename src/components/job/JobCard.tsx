@@ -12,8 +12,8 @@ type JobCardProps = {
 
 const JobCard = ({ job, variant }: JobCardProps) => {
   const { bookmark, toggleBookmark } = useBookmarkStore();
-  const isBookmarked = bookmark.includes(job.id);
-  const { slug, id, title, location } = job;
+  const isBookmarked = bookmark.includes(job.slug);
+  const { slug, title, location } = job;
 
   const bookmarkLabel = isBookmarked ? "Gemerkt" : "Job merken";
 
@@ -64,7 +64,7 @@ const JobCard = ({ job, variant }: JobCardProps) => {
       </Link>
 
       <Button
-        onClick={() => toggleBookmark(id)}
+        onClick={() => toggleBookmark(slug)}
         variant="outline"
         className={`shrink-0 rounded-full ${
           isBookmarked ? "bg-custom hover:bg-custom/95 border-transparent" : ""

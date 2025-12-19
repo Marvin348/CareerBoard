@@ -24,7 +24,7 @@ const JobList = ({ jobs, searchParams }: JobListProps) => {
     <div className="grid grid-cols-1 gap-6">
       {jobs?.map((job) => (
         <JobCard
-          key={job.id}
+          key={job.slug}
           variant="list"
           job={job}
         />

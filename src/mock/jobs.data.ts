@@ -2,7 +2,6 @@ import type { Job } from "@/api/jobs";
 
 export const jobs: Job[] = [
   {
-    id: crypto.randomUUID(),
     slug: "frontend-react-entwickler-berlin",
     title: "Frontend React Entwickler",
     company_name: "Tech GmbH",
@@ -31,7 +30,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "backend-nodejs-entwickler-hamburg",
     title: "Backend Node.js Entwickler",
     company_name: "Server AG",
@@ -60,7 +58,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "ai-engineer-berlin",
     title: "AI Engineer",
     company_name: "NeuralTech",
@@ -89,7 +86,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "blockchain-developer-hamburg",
     title: "Blockchain Developer",
     company_name: "CryptoLabs",
@@ -118,7 +114,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "embedded-software-engineer-muenchen",
     title: "Embedded Software Engineer",
     company_name: "TechEmbedded",
@@ -147,7 +142,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "game-developer-berlin",
     title: "Game Developer",
     company_name: "FunGames Studio",
@@ -176,7 +170,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "vr-ar-developer-hamburg",
     title: "VR/AR Developer",
     company_name: "ImmersiveTech",
@@ -205,7 +198,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "robotics-engineer-muenchen",
     title: "Robotics Engineer",
     company_name: "RoboTech",
@@ -234,7 +226,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "devops-cloud-engineer-berlin",
     title: "DevOps & Cloud Engineer",
     company_name: "CloudWorks",
@@ -263,7 +254,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "software-architect-hamburg",
     title: "Software Architect",
     company_name: "ArchTech",
@@ -292,7 +282,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "data-engineer-muenchen",
     title: "Data Engineer",
     company_name: "DataWorks",
@@ -321,7 +310,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "qa-automation-engineer-berlin",
     title: "QA Automation Engineer",
     company_name: "TestPro",
@@ -350,7 +338,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "marketing-manager-berlin",
     title: "Marketing Manager",
     company_name: "BrandBoost",
@@ -379,7 +366,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "graphic-designer-muenchen",
     title: "Graphic Designer",
     company_name: "CreativeFlow",
@@ -408,7 +394,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "content-writer-hamburg",
     title: "Content Writer",
     company_name: "WriteNow",
@@ -437,7 +422,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "sales-representative-berlin",
     title: "Sales Representative",
     company_name: "SalesPro",
@@ -466,7 +450,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "hr-specialist-muenchen",
     title: "HR Specialist",
     company_name: "PeopleFirst",
@@ -495,7 +478,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "kinderarzt-berlin",
     title: "Kinderarzt",
     company_name: "PediatricCare",
@@ -524,7 +506,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "physiotherapeut-hamburg",
     title: "Physiotherapeut",
     company_name: "VitalPlus",
@@ -553,7 +534,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "lehrer-mathematik-berlin",
     title: "Mathematiklehrer",
     company_name: "Gymnasium Berlin Mitte",
@@ -582,7 +562,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "architekt-muenchen",
     title: "Architekt",
     company_name: "UrbanDesign",
@@ -611,7 +590,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "journalist-hamburg",
     title: "Journalist",
     company_name: "NordNews",
@@ -640,7 +618,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "fullstack-developer-berlin",
     title: "Fullstack Developer",
     company_name: "NextGen Tech",
@@ -669,7 +646,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "product-manager-hamburg",
     title: "Product Manager",
     company_name: "InnovateNow",
@@ -698,7 +674,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "ux-ui-designer-berlin",
     title: "UX/UI Designer",
     company_name: "DesignLab",
@@ -727,7 +702,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "cybersecurity-specialist-muenchen",
     title: "Cybersecurity Specialist",
     company_name: "SecureIT",
@@ -756,7 +730,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "data-scientist-berlin",
     title: "Data Scientist",
     company_name: "Insight Analytics",
@@ -785,7 +758,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "qa-engineer-hamburg",
     title: "QA Engineer",
     company_name: "TestLab",
@@ -814,7 +786,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "cloud-architect-berlin",
     title: "Cloud Architect",
     company_name: "SkyTech",
@@ -843,7 +814,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "mobile-developer-berlin",
     title: "Mobile Developer",
     company_name: "AppWorks",
@@ -872,7 +842,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "technical-writer-muenchen",
     title: "Technical Writer",
     company_name: "DocuTech",
@@ -901,7 +870,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "it-support-specialist-hamburg",
     title: "IT Support Specialist",
     company_name: "HelpDeskPro",
@@ -930,7 +898,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "business-analyst-berlin",
     title: "Business Analyst",
     company_name: "InsightConsult",
@@ -959,7 +926,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "seo-specialist-hamburg",
     title: "SEO Specialist",
     company_name: "SearchBoost",
@@ -988,7 +954,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "social-media-manager-berlin",
     title: "Social Media Manager",
     company_name: "SocialBuzz",
@@ -1017,7 +982,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "finance-analyst-muenchen",
     title: "Finance Analyst",
     company_name: "FinConsult",
@@ -1046,7 +1010,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "legal-counsel-berlin",
     title: "Legal Counsel",
     company_name: "LawTech",
@@ -1075,7 +1038,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "project-manager-hamburg",
     title: "Project Manager",
     company_name: "BuildIt",
@@ -1104,7 +1066,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "recruiter-berlin",
     title: "Recruiter",
     company_name: "TalentHub",
@@ -1133,7 +1094,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "copywriter-muenchen",
     title: "Copywriter",
     company_name: "CreativeWords",
@@ -1162,7 +1122,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "restaurant-manager-frankfurt",
     title: "Restaurant Manager",
     company_name: "GastroPlus",
@@ -1191,7 +1150,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "physiotherapeut-dresden",
     title: "Physiotherapeut",
     company_name: "MoveWell",
@@ -1220,7 +1178,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "supply-chain-manager-stuttgart",
     title: "Supply Chain Manager",
     company_name: "LogiTech",
@@ -1249,7 +1206,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "rezeptionist-koeln",
     title: "Rezeptionist",
     company_name: "Hotel Royal",
@@ -1278,7 +1234,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "biologielaborant-muenster",
     title: "Biologielaborant",
     company_name: "BioLab",
@@ -1307,7 +1262,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "chef-kueche-hamburg",
     title: "Chef de Cuisine",
     company_name: "Gourmet Palace",
@@ -1336,7 +1290,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "schule-lehrer-muenchen",
     title: "Lehrer Grundschule",
     company_name: "Grundschule Alpenweg",
@@ -1365,7 +1318,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "architekt-dresden",
     title: "Architekt",
     company_name: "UrbanPlan",
@@ -1394,7 +1346,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "pflegefachkraft-frankfurt",
     title: "Pflegefachkraft",
     company_name: "CarePlus",
@@ -1423,7 +1374,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "event-manager-koeln",
     title: "Event Manager",
     company_name: "EventPro",
@@ -1452,7 +1402,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "logistik-koordinator-stuttgart",
     title: "Logistik Koordinator",
     company_name: "TransLog",
@@ -1481,7 +1430,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "redakteur-hamburg",
     title: "Redakteur",
     company_name: "MediaHouse",
@@ -1510,7 +1458,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "marketing-analyst-muenchen",
     title: "Marketing Analyst",
     company_name: "BrandAnalytics",
@@ -1539,7 +1486,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "it-support-specialist-freiburg",
     title: "IT Support Specialist",
     company_name: "TechHelp",
@@ -1568,7 +1514,6 @@ export const jobs: Job[] = [
     ],
   },
   {
-    id: crypto.randomUUID(),
     slug: "event-techniker-stuttgart",
     title: "Event Techniker",
     company_name: "StageWorks",

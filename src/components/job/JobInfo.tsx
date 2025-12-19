@@ -10,7 +10,7 @@ const JobInfo = ({ job }: { job: Job }) => {
         <h3 className="font-bold">Deine Aufgaben</h3>
         <ul className="">
           {responsibilities.map((r) => (
-            <li key={r}>{r}</li>
+            <li key={r}>• {r}</li>
           ))}
         </ul>
       </div>
@@ -18,14 +18,14 @@ const JobInfo = ({ job }: { job: Job }) => {
         <h3 className="font-bold">Was bringst du mit</h3>
         <ul className="">
           {qualifications.map((q) => (
-            <li key={q}>{q}</li>
+            <li key={q}>• {q}</li>
           ))}
         </ul>
       </div>
       <div className="mt-4">
         <h3 className="font-bold">Was bieten wir dir</h3>
         <ul className="">
-          {benefits && benefits.map((b) => <li key={b}>{b}</li>)}
+          {benefits && benefits.map((b) => <li key={b}>• {b}</li>)}
         </ul>
       </div>
     </>

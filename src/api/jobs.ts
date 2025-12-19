@@ -1,7 +1,6 @@
 import { jobs } from "@/mock/jobs.data";
 
 export type Job = {
-  id: string;
   slug: string;
   title: string;
   company_name: string;
