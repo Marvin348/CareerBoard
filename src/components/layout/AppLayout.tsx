@@ -8,7 +8,6 @@ const AppLayout = () => {
         <Header />
       </div>
       <div className="max-w-[1300px] mx-auto px-8">
-        <div className="font-bold">SIDEBAR</div>
         <main>
           <Outlet />
         </main>

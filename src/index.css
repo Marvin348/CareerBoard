@@ -11,6 +11,15 @@ body {
   --color-custom: #3f6184;
 }
 
+@layer utilities {
+  .overlay {
+    @apply fixed inset-0 bg-black/30 z-50;
+  }
+  .no-scrollbar {
+    @apply [scrollbar-width:none] [&::-webkit-scrollbar]:hidden;
+  }
+}
+
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

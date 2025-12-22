@@ -6,11 +6,19 @@ export type Job = {
   company_name: string;
   location: string;
   remote: boolean;
+  work_type: "Vollzeit" | "Teilzeit" | "Aushilfe" | "Student" | "Selbstständig";
+  career_level:
+    | "Praktikant"
+    | "Berufseinsteiger"
+    | "Mit Berufserfahrung"
+    | "Manager"
+    | "Geschäftsführer";
   tags: string[];
   short_intro: string;
   responsibilities: string[];
   qualifications: string[];
   benefits?: string[];
+  posted_at: string;
 };
 
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));

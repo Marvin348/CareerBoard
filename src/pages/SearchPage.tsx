@@ -1,30 +1,33 @@
 import { fetchJobs } from "@/api/jobs";
 import JobList from "@/components/job/JobList";
 import SearchBar from "@/components/search/SearchBar";
-import { Spinner } from "@/components/ui/spinner";
 import { useQuery } from "@tanstack/react-query";
 import { useSearchStore } from "@/store/search/useSearchStore";
 import Pagination from "@/components/search/Pagination";
 import { usePagination } from "@/hooks/usePagination";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import SearchFilters from "@/components/filter/SearchFilters";
+import { useFilterStore } from "@/store/filter/useFilterStore";
+useFilterStore;
+import { useFilteredJobs } from "@/hooks/useFilteredJobs";
+import ActiveFiltersBar from "@/components/filter/ActiveFiltersBar";
+import MobileFilter from "@/components/filter/MobileFilter";
 
 const SearchPage = () => {
+  const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
+
   const searchParams = useSearchStore((state) => state.searchParams);
+  const filter = useFilterStore((state) => state.filter);
 
   const { data, isLoading, error } = useQuery({
     queryKey: ["jobs"],
     queryFn: fetchJobs,
   });
 
-  // if (isLoading) return <Spinner />;
-
-  console.log(data);
-  console.log(searchParams);
-
   const jobQuery = searchParams?.job.toLowerCase() ?? "";
   const locationQuery = searchParams?.location.toLowerCase() ?? "";
 
-  const filteredJobs = data?.filter((job) => {
+  const filteredBySearch = data?.filter((job) => {
     if (!searchParams.job && !searchParams.location) return true;
 
     const matchesJob =
@@ -38,6 +41,8 @@ const SearchPage = () => {
     return matchesJob && matchesLocation;
   });
 
+  const filteredJobs = useFilteredJobs(filteredBySearch ?? [], filter);
+
   const { currentPage, setCurrentPage, totalPages, pageData } = usePagination(
     filteredJobs ?? []
   );
@@ -46,26 +51,52 @@ const SearchPage = () => {
     setCurrentPage(1);
   }, [searchParams]);
 
+  console.log(filteredJobs);
+
+  console.log(filter);
+
   return (
     <>
-      <div>SearchPage</div>
-      <section className="max-w-lg mx-auto">
+      <section className="mt-10 max-w-lg mx-auto">
         <SearchBar />
       </section>
 
       <section className="mt-10">
-        <JobList jobs={pageData ?? []} searchParams={searchParams} />
+        <div className="flex gap-8">
+          <aside className="hidden lg:flex max-w-80 flex-col gap-8 text-sm px-4">
+            <SearchFilters filter={filter} />
+          </aside>
+
+          <div className="w-full">
+            <div className="mb-4 overflow-x-auto no-scrollbar">
+              <ActiveFiltersBar
+                filter={filter}
+                onOpen={() => setMobileFilterOpen(true)}
+              />
+            </div>
+
+            <div>
+              <JobList jobs={pageData ?? []} searchParams={searchParams} />
+            </div>
+            <div className="flex justify-center my-8">
+              <Pagination
+                currentPage={currentPage}
+                setCurrentPage={setCurrentPage}
+                prev={() => setCurrentPage((p) => Math.max(1, p - 1))}
+                next={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
+                totalPages={totalPages}
+              />
+            </div>
+          </div>
+        </div>
       </section>
 
-      <div className="flex justify-center my-4">
-        <Pagination
-          currentPage={currentPage}
-          setCurrentPage={setCurrentPage}
-          prev={() => setCurrentPage((p) => Math.max(1, p - 1))}
-          next={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-          totalPages={totalPages}
-        />
-      </div>
+      <MobileFilter
+        filter={filter}
+        onClose={() => setMobileFilterOpen(false)}
+        mobileFilter={mobileFilterOpen}
+        jobs={filteredJobs}
+      />
     </>
   );
 };

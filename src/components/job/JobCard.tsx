@@ -46,7 +46,7 @@ const JobCard = ({ job, variant }: JobCardProps) => {
             {job.tags.map((tag) => (
               <div
                 key={tag}
-                className="bg-gray-200/70 text-xs p-1 rounded-md font-medium"
+                className="bg-gray-200/70 text-xs py-1 px-2 rounded-full font-medium"
               >
                 {tag}
               </div>
@@ -70,7 +70,7 @@ const JobCard = ({ job, variant }: JobCardProps) => {
           isBookmarked ? "bg-custom hover:bg-custom/95 border-transparent" : ""
         }`}
       >
-        <div className={`hidden md:block ${isBookmarked && "text-white"}`}>
+        <div className={`hidden sm:block ${isBookmarked && "text-white"}`}>
           {bookmarkLabel}
         </div>
         <Bookmark className={`${isBookmarked ? "text-white" : ""}`} />

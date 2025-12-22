@@ -8,6 +8,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["React", "TypeScript", "Frontend"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Entwickle moderne Webapplikationen mit React und TypeScript für innovative Kundenprojekte in Berlin.",
     responsibilities: [
@@ -36,6 +39,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Node", "API", "Backend"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Gestalte skalierbare Backend-Systeme mit Node.js und bringe APIs für Web- und Mobile-Projekte zum Laufen.",
     responsibilities: [
@@ -64,6 +70,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["AI", "Machine Learning", "Python"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Entwickle KI-gestützte Lösungen für Bild- und Sprachverarbeitung in einem interdisziplinären Team.",
     responsibilities: [
@@ -92,6 +101,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Blockchain", "Solidity", "Smart Contracts"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Arbeite an dezentralen Finanzanwendungen und entwickle sichere Smart Contracts auf Ethereum und anderen Plattformen.",
     responsibilities: [
@@ -120,6 +132,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Embedded", "C/C++", "Firmware"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Entwickle Firmware und Software für Mikrocontroller und eingebettete Systeme in industriellen Anwendungen.",
     responsibilities: [
@@ -148,6 +163,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Game Development", "Unity", "C#"],
+    work_type: "Teilzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Kreiere spannende Spiele mit Unity oder Unreal Engine und bringe kreative Ideen zum Leben.",
     responsibilities: [
@@ -176,6 +194,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: true,
     tags: ["VR", "AR", "Unity", "3D Development"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-17",
     short_intro:
       "Entwickle immersive Virtual- und Augmented-Reality-Anwendungen für Industrie und Entertainment.",
     responsibilities: [
@@ -204,6 +225,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Robotics", "ROS", "Embedded", "Automation"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Entwickle autonome Roboterlösungen für Industrie und Forschung, von Steuerung bis Sensorik.",
     responsibilities: [
@@ -232,6 +256,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["DevOps", "Cloud", "CI/CD", "Automation"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Automatisiere Deployments, optimiere Cloud-Infrastrukturen und entwickle stabile CI/CD-Pipelines.",
     responsibilities: [
@@ -260,6 +287,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Architecture", "Software Design", "Leadership", "Scalability"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Gestalte skalierbare Software-Architekturen, berate Entwicklerteams und treibe technologische Entscheidungen voran.",
     responsibilities: [
@@ -288,6 +318,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["Data Engineering", "Python", "ETL", "Big Data"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Entwickle Datenpipelines, bereite Daten für Analysen auf und arbeite mit Big Data Technologien.",
     responsibilities: [
@@ -316,6 +349,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["QA", "Automation", "Testing", "Selenium"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Entwickle automatisierte Tests für Web- und Mobile-Anwendungen und stelle höchste Qualität sicher.",
     responsibilities: [
@@ -344,6 +380,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Marketing", "Digital", "SEO", "Strategy"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-17",
     short_intro:
       "Steuere digitale Marketingkampagnen, optimiere Kanäle und steigere Markenbekanntheit.",
     responsibilities: [
@@ -372,6 +411,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["Design", "Photoshop", "Illustrator", "Creativity"],
+    work_type: "Vollzeit",
+    career_level: "Praktikant",
+    posted_at: "2025-12-17",
     short_intro:
       "Gestalte visuell ansprechende Marketingmaterialien und digitale Inhalte für Kundenprojekte.",
     responsibilities: [
@@ -400,6 +442,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: true,
     tags: ["Content", "Writing", "SEO", "Marketing"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Erstelle hochwertigen Content für Websites, Blogs und Social Media mit Fokus auf SEO und Lesbarkeit.",
     responsibilities: [
@@ -428,6 +473,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: false,
     tags: ["Sales", "CRM", "B2B"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Akquiriere neue Kunden, pflege bestehende Beziehungen und steigere Umsätze im B2B-Bereich.",
     responsibilities: [
@@ -456,6 +504,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["HR", "Recruiting", "Employee Relations"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Betreue Mitarbeiter, unterstütze Recruiting-Prozesse und fördere eine positive Unternehmenskultur.",
     responsibilities: [
@@ -484,6 +535,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: false,
     tags: ["Medizin", "Kinderheilkunde", "Gesundheit"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Betreue Kinder und Jugendliche, diagnostiziere Erkrankungen und begleite Vorsorgeuntersuchungen.",
     responsibilities: [
@@ -512,6 +566,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Physiotherapie", "Gesundheit", "Patient Care"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-12",
     short_intro:
       "Führe physiotherapeutische Behandlungen durch und unterstütze Patienten bei Rehabilitation und Prävention.",
     responsibilities: [
@@ -540,6 +597,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: false,
     tags: ["Lehre", "Mathematik", "Bildung"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Unterrichte Schülerinnen und Schüler in Mathematik, fördere individuelles Lernen und unterstütze Prüfungen.",
     responsibilities: [
@@ -568,6 +628,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Architektur", "Design", "CAD"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Entwerfe Gebäude und Innenräume, erstelle Pläne und bringe nachhaltige Architekturprojekte zum Leben.",
     responsibilities: [
@@ -596,6 +659,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: true,
     tags: ["Journalismus", "Recherche", "Schreiben"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-12",
     short_intro:
       "Recherchiere, schreibe Artikel und Berichte für Print- und Online-Medien.",
     responsibilities: [
@@ -624,6 +690,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Fullstack", "React", "Node.js", "TypeScript"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Entwickle moderne Webanwendungen von Frontend bis Backend und bring innovative Projekte zum Laufen.",
     responsibilities: [
@@ -652,6 +721,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Product Management", "Strategy", "Agile"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-12",
     short_intro:
       "Leite Produkte von der Idee bis zur Markteinführung, koordiniere Teams und priorisiere Features.",
     responsibilities: [
@@ -680,6 +752,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["UX", "UI", "Figma", "Prototyping"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Gestalte intuitive Interfaces und verbessere die User Experience unserer Web- und Mobile-Produkte.",
     responsibilities: [
@@ -708,6 +783,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Security", "Network", "Penetration Testing"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Schütze Unternehmensnetzwerke und Systeme vor Angriffen und implementiere Sicherheitslösungen.",
     responsibilities: [
@@ -736,6 +814,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Data Science", "Python", "Machine Learning"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-12",
     short_intro:
       "Analysiere komplexe Daten und entwickle Machine-Learning-Modelle zur Optimierung von Geschäftsprozessen.",
     responsibilities: [
@@ -764,6 +845,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["QA", "Testing", "Automation", "Selenium"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Sichere die Qualität von Softwareprodukten durch manuelle und automatisierte Tests.",
     responsibilities: [
@@ -792,6 +876,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Cloud", "AWS", "Azure", "Architecture"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Gestalte skalierbare Cloud-Architekturen und betreue Migrationen zu Cloud-Plattformen.",
     responsibilities: [
@@ -820,6 +907,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["iOS", "Android", "Flutter", "React Native"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-08-17",
     short_intro:
       "Entwickle native und cross-platform Mobile-Apps für Kunden und eigene Produkte.",
     responsibilities: [
@@ -848,6 +938,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["Documentation", "Writing", "Tech"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-10-17",
     short_intro:
       "Erstelle verständliche technische Dokumentationen für Software und Hardware Produkte.",
     responsibilities: [
@@ -876,6 +969,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["IT", "Support", "Helpdesk"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-10-17",
     short_intro:
       "Unterstütze Anwender bei IT-Problemen und stelle reibungslose Abläufe in der IT sicher.",
     responsibilities: [
@@ -904,6 +1000,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Business Analysis", "Data", "Process Improvement"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-24",
     short_intro:
       "Analysiere Geschäftsprozesse, identifiziere Optimierungspotenziale und unterstütze Entscheidungsträger.",
     responsibilities: [
@@ -932,6 +1031,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: true,
     tags: ["SEO", "Marketing", "Content Optimization"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-19",
     short_intro:
       "Optimiere Webseiten für Suchmaschinen, steigere Sichtbarkeit und organischen Traffic.",
     responsibilities: [
@@ -960,6 +1062,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Social Media", "Marketing", "Content"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-15",
     short_intro:
       "Verwalte Social-Media-Kanäle, erstelle Content und analysiere Performance für maximale Reichweite.",
     responsibilities: [
@@ -988,6 +1093,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Finance", "Accounting", "Excel", "Reporting"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Analysiere Finanzdaten, erstelle Reports und unterstütze Entscheidungen im Controlling und Accounting.",
     responsibilities: [
@@ -1016,6 +1124,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Legal", "Compliance", "Contracts"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Berate das Unternehmen in rechtlichen Fragen, prüfe Verträge und unterstütze Compliance-Maßnahmen.",
     responsibilities: [
@@ -1044,6 +1155,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Project Management", "Agile", "Scrum"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-17",
     short_intro:
       "Leite Projekte, koordiniere Teams und stelle termingerechte Lieferungen sicher.",
     responsibilities: [
@@ -1072,6 +1186,9 @@ export const jobs: Job[] = [
     location: "Berlin",
     remote: true,
     tags: ["Recruiting", "HR", "Talent Acquisition"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Finde und betreue Talente, führe Interviews und unterstütze den gesamten Recruiting-Prozess.",
     responsibilities: [
@@ -1100,6 +1217,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["Copywriting", "Content", "Marketing"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-17",
     short_intro:
       "Erstelle überzeugende Texte für Kampagnen, Websites und Social Media mit Fokus auf Conversion.",
     responsibilities: [
@@ -1128,6 +1248,9 @@ export const jobs: Job[] = [
     location: "Frankfurt",
     remote: false,
     tags: ["Hospitality", "Management", "Food & Beverage"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-15",
     short_intro:
       "Führe unser Restaurantteam, optimiere Abläufe und sorge für exzellenten Gästeservice.",
     responsibilities: [
@@ -1156,6 +1279,9 @@ export const jobs: Job[] = [
     location: "Dresden",
     remote: false,
     tags: ["Physiotherapy", "Health", "Patient Care"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-15",
     short_intro:
       "Betreue Patienten, erstelle individuelle Therapiepläne und unterstütze Rehabilitation.",
     responsibilities: [
@@ -1184,6 +1310,9 @@ export const jobs: Job[] = [
     location: "Stuttgart",
     remote: false,
     tags: ["Logistics", "Supply Chain", "Management"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-12-15",
     short_intro:
       "Optimiere Lieferketten, koordiniere Lieferanten und sorge für effiziente Prozesse.",
     responsibilities: [
@@ -1212,6 +1341,9 @@ export const jobs: Job[] = [
     location: "Köln",
     remote: false,
     tags: ["Reception", "Hospitality", "Customer Service"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-15",
     short_intro:
       "Empfange Gäste, organisiere Check-Ins und unterstütze das Hotelteam im Tagesgeschäft.",
     responsibilities: [
@@ -1240,6 +1372,9 @@ export const jobs: Job[] = [
     location: "Münster",
     remote: false,
     tags: ["Labor", "Biologie", "Research"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-11",
     short_intro:
       "Führe Experimente durch, analysiere Proben und dokumentiere Ergebnisse in unserem Labor.",
     responsibilities: [
@@ -1268,6 +1403,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: false,
     tags: ["Chef", "Cooking", "Gastronomy"],
+    work_type: "Vollzeit",
+    career_level: "Praktikant",
+    posted_at: "2025-12-12",
     short_intro:
       "Leite die Küche, entwickle Menüs und sorge für höchste kulinarische Qualität.",
     responsibilities: [
@@ -1296,6 +1434,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: false,
     tags: ["Lehre", "Education", "Teaching"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-04-19",
     short_intro:
       "Unterrichte Kinder, fördere individuelle Lernentwicklung und gestalte abwechslungsreichen Unterricht.",
     responsibilities: [
@@ -1324,6 +1465,9 @@ export const jobs: Job[] = [
     location: "Dresden",
     remote: false,
     tags: ["Architecture", "Design", "Project Management"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-11-17",
     short_intro:
       "Plane und gestalte Gebäudeprojekte, von Konzept bis Umsetzung, inkl. nachhaltiger Architektur.",
     responsibilities: [
@@ -1352,6 +1496,9 @@ export const jobs: Job[] = [
     location: "Frankfurt",
     remote: false,
     tags: ["Healthcare", "Nursing", "Patient Care"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-10-17",
     short_intro:
       "Versorge Patienten, dokumentiere Pflegeleistungen und unterstütze im Alltag und medizinischen Maßnahmen.",
     responsibilities: [
@@ -1380,6 +1527,9 @@ export const jobs: Job[] = [
     location: "Köln",
     remote: false,
     tags: ["Events", "Management", "Coordination"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-03-15",
     short_intro:
       "Plane, organisiere und führe Events für Kunden durch, von Firmenveranstaltungen bis Messen.",
     responsibilities: [
@@ -1408,6 +1558,9 @@ export const jobs: Job[] = [
     location: "Stuttgart",
     remote: false,
     tags: ["Logistics", "Coordination", "Supply Chain"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-03-17",
     short_intro:
       "Koordiniere Transportprozesse, überwache Lagerbestände und optimiere Lieferketten.",
     responsibilities: [
@@ -1436,6 +1589,9 @@ export const jobs: Job[] = [
     location: "Hamburg",
     remote: true,
     tags: ["Content", "Writing", "Journalism"],
+    work_type: "Student",
+    career_level: "Praktikant",
+    posted_at: "2025-12-17",
     short_intro:
       "Erstelle hochwertige Inhalte für Print- und Online-Medien, recherchiere und bearbeite Texte.",
     responsibilities: [
@@ -1464,6 +1620,9 @@ export const jobs: Job[] = [
     location: "München",
     remote: true,
     tags: ["Marketing", "Analytics", "Data"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-10-10",
     short_intro:
       "Analysiere Marketingkampagnen, optimiere Budgets und gewinne wertvolle Insights für die Strategie.",
     responsibilities: [
@@ -1492,6 +1651,9 @@ export const jobs: Job[] = [
     location: "Freiburg",
     remote: false,
     tags: ["IT", "Support", "Helpdesk"],
+    work_type: "Vollzeit",
+    career_level: "Manager",
+    posted_at: "2025-11-12",
     short_intro:
       "Unterstütze Anwender bei IT-Problemen, löse Tickets und stelle reibungslose Abläufe sicher.",
     responsibilities: [
@@ -1520,6 +1682,9 @@ export const jobs: Job[] = [
     location: "Stuttgart",
     remote: false,
     tags: ["Events", "Technik", "Audio/Video"],
+    work_type: "Teilzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-06-17",
     short_intro:
       "Betreue die technische Umsetzung von Events, inklusive Licht-, Audio- und Videotechnik.",
     responsibilities: [
@@ -1540,5 +1705,196 @@ export const jobs: Job[] = [
       "Team-Events",
       "Moderne technische Ausstattung",
     ],
+  },
+  {
+    slug: "junior-frontend-entwickler-koeln",
+    title: "Junior Frontend Entwickler",
+    company_name: "Webstudio Rhein",
+    location: "Köln",
+    remote: true,
+    tags: ["HTML", "CSS", "JavaScript", "React"],
+    short_intro:
+      "Du möchtest nach Ausbildung oder Bootcamp als Frontend Entwickler durchstarten? Bei uns arbeitest du an echten Kundenprojekten und lernst Schritt für Schritt dazu.",
+    responsibilities: [
+      "Umsetzung von UI-Designs in HTML, CSS und JavaScript",
+      "Mitarbeit an React-Komponenten unter Anleitung",
+      "Pflege bestehender Webseiten und kleiner Features",
+      "Zusammenarbeit mit Designern und Backend-Entwicklern",
+    ],
+    qualifications: [
+      "Grundkenntnisse in HTML, CSS und JavaScript",
+      "Erste Erfahrung mit React von Vorteil",
+      "Motivation zu lernen und sauberen Code zu schreiben",
+      "Teamfähigkeit und Zuverlässigkeit",
+    ],
+    benefits: [
+      "Remote-Arbeit möglich",
+      "Mentoring durch erfahrene Entwickler",
+      "Zeit für Lernen und Weiterbildung",
+      "Lockere Agentur-Atmosphäre",
+    ],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-16T09:00:00Z",
+  },
+  {
+    slug: "kaufmaennischer-sachbearbeiter-leipzig",
+    title: "Kaufmännischer Sachbearbeiter",
+    company_name: "Mittelstand Plus GmbH",
+    location: "Leipzig",
+    remote: false,
+    tags: ["Büro", "Organisation", "Rechnungen"],
+    short_intro:
+      "Zur Unterstützung unseres Backoffice-Teams suchen wir eine strukturierte und zuverlässige Persönlichkeit mit Freude an Organisation.",
+    responsibilities: [
+      "Bearbeitung von Rechnungen und Angeboten",
+      "Pflege von Kundendaten im internen System",
+      "Unterstützung der Buchhaltung",
+      "Allgemeine administrative Tätigkeiten",
+    ],
+    qualifications: [
+      "Abgeschlossene kaufmännische Ausbildung",
+      "Sicherer Umgang mit MS Office",
+      "Sorgfältige und strukturierte Arbeitsweise",
+      "Kommunikationsstärke",
+    ],
+    benefits: [
+      "Fester Arbeitsplatz",
+      "Gleitzeit",
+      "Zuschuss zum Deutschlandticket",
+    ],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-10T08:30:00Z",
+  },
+  {
+    slug: "social-media-manager-teilzeit-hannover",
+    title: "Social Media Manager (Teilzeit)",
+    company_name: "Creative Minds Agency",
+    location: "Hannover",
+    remote: true,
+    tags: ["Social Media", "Instagram", "Content"],
+    short_intro:
+      "Du liebst Social Media und hast ein Gespür für Trends? Dann unterstütze unser Team bei der Betreuung verschiedener Kundenkanäle.",
+    responsibilities: [
+      "Planung und Erstellung von Social-Media-Content",
+      "Community-Management",
+      "Auswertung von Reichweiten und Kennzahlen",
+      "Zusammenarbeit mit Grafik und Redaktion",
+    ],
+    qualifications: [
+      "Erfahrung mit Instagram, TikTok oder LinkedIn",
+      "Kreatives Denken und Textsicherheit",
+      "Grundkenntnisse in Analytics von Vorteil",
+      "Selbstständige Arbeitsweise",
+    ],
+    benefits: ["100 % Remote", "Flexible Arbeitszeiten", "Kreative Freiheit"],
+    work_type: "Teilzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-18T11:15:00Z",
+  },
+  {
+    slug: "verkaeufer-einzelhandel-muenster",
+    title: "Verkäufer im Einzelhandel",
+    company_name: "Modehaus Nord",
+    location: "Münster",
+    remote: false,
+    tags: ["Einzelhandel", "Beratung", "Verkauf"],
+    short_intro:
+      "Für unser Modegeschäft suchen wir freundliche Unterstützung im Verkauf mit Spaß am Umgang mit Menschen.",
+    responsibilities: [
+      "Beratung von Kundinnen und Kunden",
+      "Warenpräsentation",
+      "Kassiertätigkeiten",
+      "Unterstützung bei Inventuren",
+    ],
+    qualifications: [
+      "Freundliches Auftreten",
+      "Serviceorientierung",
+      "Flexibilität bei Arbeitszeiten",
+      "Erste Verkaufserfahrung von Vorteil",
+    ],
+    benefits: ["Mitarbeiterrabatte", "Festes Team", "Planbare Schichten"],
+    work_type: "Teilzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-11-30T10:00:00Z",
+  },
+  {
+    slug: "junior-ux-designer-stuttgart",
+    title: "Junior UX Designer",
+    company_name: "ProductLab",
+    location: "Stuttgart",
+    remote: true,
+    tags: ["UX", "UI", "Figma", "Design"],
+    short_intro:
+      "Als Junior UX Designer arbeitest du an nutzerzentrierten digitalen Produkten und entwickelst dich fachlich weiter.",
+    responsibilities: [
+      "Erstellung von Wireframes und Prototypen",
+      "User Research und einfache Usability-Tests",
+      "Zusammenarbeit mit Product und Development",
+      "Pflege von Design-Systemen",
+    ],
+    qualifications: [
+      "Erste Erfahrung mit UX/UI Design",
+      "Kenntnisse in Figma oder ähnlichen Tools",
+      "Grundverständnis für Nutzerbedürfnisse",
+      "Lernbereitschaft",
+    ],
+    benefits: ["Remote-Arbeit", "Design-Mentoring", "Weiterbildungsbudget"],
+    work_type: "Vollzeit",
+    career_level: "Berufseinsteiger",
+    posted_at: "2025-12-14T14:45:00Z",
+  },
+  {
+    slug: "logistik-koordinator-dortmund",
+    title: "Logistik Koordinator",
+    company_name: "SupplyChain Solutions",
+    location: "Dortmund",
+    remote: false,
+    tags: ["Logistik", "Organisation", "Planung"],
+    short_intro:
+      "Koordiniere Warenflüsse und unterstütze unser Logistikteam bei der täglichen Planung und Optimierung.",
+    responsibilities: [
+      "Koordination von Lieferungen",
+      "Abstimmung mit Speditionen",
+      "Pflege von Lieferplänen",
+      "Optimierung interner Abläufe",
+    ],
+    qualifications: [
+      "Erfahrung in Logistik oder Disposition",
+      "Organisationstalent",
+      "Stressresistenz",
+      "Gute Kommunikationsfähigkeiten",
+    ],
+    benefits: ["Sicherer Arbeitsplatz", "Geregelte Arbeitszeiten"],
+    work_type: "Vollzeit",
+    career_level: "Mit Berufserfahrung",
+    posted_at: "2025-12-05T07:45:00Z",
+  },
+  {
+    slug: "studentische-hilfskraft-it-bochum",
+    title: "Studentische Hilfskraft IT",
+    company_name: "Campus IT Services",
+    location: "Bochum",
+    remote: false,
+    tags: ["IT Support", "Student", "Helpdesk"],
+    short_intro:
+      "Unterstütze unser IT-Team an der Hochschule bei Support-Anfragen und kleineren technischen Aufgaben.",
+    responsibilities: [
+      "Erste Anlaufstelle bei IT-Problemen",
+      "Installation von Software",
+      "Pflege von Benutzerkonten",
+      "Dokumentation einfacher Prozesse",
+    ],
+    qualifications: [
+      "Eingeschriebener Student",
+      "Grundkenntnisse in IT",
+      "Hilfsbereitschaft",
+      "Zuverlässigkeit",
+    ],
+    benefits: ["Flexible Arbeitszeiten", "Praxisnahe IT-Erfahrung"],
+    work_type: "Student",
+    career_level: "Praktikant",
+    posted_at: "2025-12-19T08:00:00Z",
   },
 ];

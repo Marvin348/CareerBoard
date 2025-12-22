@@ -9,15 +9,12 @@ const Header = () => {
           <h2 className="font-bold text-2xl">CareerBoard</h2>
         </Link>
         <div className="flex items-center gap-6">
-          <Button className="bg-custom hover:bg-custom/95">
-            <Link
-              to="/analytics"
-              className="flex items-center gap-1"
-            >
+         
+            <Link to="/analytics" className="flex flex-col items-center p-2 rounded-xl text-sm font-medium hover:bg-gray-100">
+              <ChartCandlestick size="20" />
               Analytics
-              <ChartCandlestick />
             </Link>
-          </Button>
+       
           <Button className="hidden">Anmelden</Button>
         </div>
       </nav>
