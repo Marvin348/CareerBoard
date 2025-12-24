@@ -52,7 +52,7 @@ const SearchPage = () => {
   }, [searchParams]);
 
   console.log(filteredJobs);
-
+  console.log(searchParams)
   console.log(filter);
 
   return (
