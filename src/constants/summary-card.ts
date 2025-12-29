@@ -10,14 +10,14 @@ export type SummaryCardConfig = {
 export const SUMMARY_CARD: SummaryCardConfig[] = [
   {
     key: "bookmark",
-    label: "Gespeichert",
+    label: "Gemerkt",
     meta: "insgesamt",
     icon: Bookmark,
   },
   {
     key: "applied",
     label: "Beworben",
-    meta: "davon diese Woche",
+    meta: "letzte Änderung vor",
     icon: Briefcase,
   },
   {

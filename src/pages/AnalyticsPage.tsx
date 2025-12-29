@@ -5,6 +5,7 @@ import SummaryCardGroup from "@/components/analytics/SummaryCardGroup";
 import AnalyticsJobList from "@/components/analytics/AnalyticsJobList";
 import { useQuery } from "@tanstack/react-query";
 import { fetchJobs } from "@/api/jobs";
+import { Spinner } from "@/components/ui/spinner";
 
 const AnalyticsPage = () => {
   const bookmark = useBookmarkStore((state) => state.bookmark);
@@ -16,32 +17,41 @@ const AnalyticsPage = () => {
     queryFn: fetchJobs,
   });
 
-  const bookmarkCount = bookmark.length;
-  const appliedCount = applied.length;
-  const jobNotesCount = Object.keys(jobNotes).length;
-
-  console.log(data);
-
   const appliedSlug = applied.map((j) => j.slug);
   const filteredJobs = data?.filter((j) => appliedSlug.includes(j.slug));
 
-  console.log(applied);
-  console.log(filteredJobs);
+  const filteredBookmarks = data?.filter((j) => bookmark.includes(j.slug));
 
-  // Berechnung im paren/custom hook appliedAt (date)
+  console.log("TEST:", filteredBookmarks);
+  console.log("JOBNOTES:", jobNotes);
+  console.log("BOOKMARK", bookmark);
+  console.log("APPLIED", applied);
+
+  if (isLoading || !data)
+    return (
+      <div className="flex items-center justify-center h-screen">
+        <Spinner className="size-8 text-custom" />
+      </div>
+    );
 
   return (
     <>
       <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         <SummaryCardGroup
-          bookmarkCount={bookmarkCount}
-          appliedCount={appliedCount}
-          jobNotesCount={jobNotesCount}
+          bookmark={bookmark}
+          applied={applied}
+          jobNotes={jobNotes}
         />
       </div>
 
-      <div className="mt-12 border p-4 rounded-xl">
-        <AnalyticsJobList appliedJobs={filteredJobs ?? []} />
+      <div className="mt-12 flex flex-col md:flex-row justify-between gap-6">
+        <div className="w-full border p-4 rounded-xl">
+          <AnalyticsJobList data={filteredJobs ?? []} type="applied" />
+        </div>
+
+        <div className="w-full border p-4 rounded-xl">
+          <AnalyticsJobList data={filteredBookmarks ?? []} type="bookmarked" />
+        </div>
       </div>
     </>
   );

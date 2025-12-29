@@ -1,23 +1,28 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export type JobNotes = {
-  [jobSlug: string]: string;
+export type JobNote = {
+  slug: string;
+  note: string;
+  createdAt: string;
 };
 
 type NotesStore = {
-  jobNotes: JobNotes;
-  setJobNote: (jobSlug: string, note: string) => void;
+  jobNotes: JobNote[];
+  setJobNote: (slug: string, note: string) => void;
 };
 
 export const useNotesStore = create<NotesStore>()(
   persist(
     (set) => ({
-      jobNotes: {},
+      jobNotes: [],
 
-      setJobNote: (jobSlug, note) =>
+      setJobNote: (slug, note) =>
         set((state) => ({
-          jobNotes: { ...state.jobNotes, [jobSlug]: note },
+          jobNotes: [
+            ...state.jobNotes,
+            { slug, note, createdAt: new Date().toISOString() },
+          ],
         })),
     }),
     {

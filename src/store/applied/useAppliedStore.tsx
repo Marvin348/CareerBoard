@@ -4,7 +4,7 @@ import { persist } from "zustand/middleware";
 
 export type Applied = {
   slug: string;
-  appliedAt: string;
+  createdAt: string;
 };
 
 type AppliedStore = {
@@ -28,7 +28,7 @@ export const useAppliedStore = create<AppliedStore>()(
           return {
             applied: [
               ...state.applied,
-              { slug: job.slug, appliedAt: new Date().toISOString() },
+              { slug: job.slug, createdAt: new Date().toISOString() },
             ],
           };
         }),

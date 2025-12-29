@@ -30,11 +30,12 @@ const DetailsPage = () => {
       </div>
     );
 
-  const note = jobNotes[data.slug] ?? "";
+  const selectedNotes = jobNotes.filter((n) => n.slug === slug) ?? [];
 
   // console.log(slug);
   // console.log(data);
   // console.log(jobNotes);
+
 
   return (
     <div>
@@ -56,7 +57,7 @@ const DetailsPage = () => {
       </div>
 
       <div>
-        <JobNoteDisplay note={note} />
+        <JobNoteDisplay selectedNotes={selectedNotes} />
       </div>
 
       <div className="my-8">
