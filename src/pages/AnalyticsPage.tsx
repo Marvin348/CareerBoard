@@ -6,11 +6,14 @@ import AnalyticsJobList from "@/components/analytics/AnalyticsJobList";
 import { useQuery } from "@tanstack/react-query";
 import { fetchJobs } from "@/api/jobs";
 import { Spinner } from "@/components/ui/spinner";
+import TopSearches from "@/components/analytics/TopSearches";
+import { useSearchHistoryStore } from "@/store/searchHistory/useSearchHistoryStore";
 
 const AnalyticsPage = () => {
   const bookmark = useBookmarkStore((state) => state.bookmark);
   const applied = useAppliedStore((state) => state.applied);
   const jobNotes = useNotesStore((state) => state.jobNotes);
+  const searchHistory = useSearchHistoryStore((state) => state.searchHistory);
 
   const { data, isLoading, error } = useQuery({
     queryKey: ["jobs"],
@@ -21,11 +24,6 @@ const AnalyticsPage = () => {
   const filteredJobs = data?.filter((j) => appliedSlug.includes(j.slug));
 
   const filteredBookmarks = data?.filter((j) => bookmark.includes(j.slug));
-
-  console.log("TEST:", filteredBookmarks);
-  console.log("JOBNOTES:", jobNotes);
-  console.log("BOOKMARK", bookmark);
-  console.log("APPLIED", applied);
 
   if (isLoading || !data)
     return (
@@ -52,6 +50,10 @@ const AnalyticsPage = () => {
         <div className="w-full border p-4 rounded-xl">
           <AnalyticsJobList data={filteredBookmarks ?? []} type="bookmarked" />
         </div>
+      </div>
+
+      <div className="mt-6 w-full border p-4 rounded-xl">
+        <TopSearches searchHistory={searchHistory} />
       </div>
     </>
   );

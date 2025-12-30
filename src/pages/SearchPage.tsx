@@ -12,12 +12,16 @@ useFilterStore;
 import { useFilteredJobs } from "@/hooks/useFilteredJobs";
 import ActiveFiltersBar from "@/components/filter/ActiveFiltersBar";
 import MobileFilter from "@/components/filter/MobileFilter";
+import { useSearchHistoryStore } from "@/store/searchHistory/useSearchHistoryStore";
 
 const SearchPage = () => {
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
 
   const searchParams = useSearchStore((state) => state.searchParams);
   const filter = useFilterStore((state) => state.filter);
+  const setSearchHistory = useSearchHistoryStore(
+    (state) => state.setSearchHistory
+  );
 
   const { data, isLoading, error } = useQuery({
     queryKey: ["jobs"],
@@ -41,6 +45,17 @@ const SearchPage = () => {
     return matchesJob && matchesLocation;
   });
 
+  const firstHistoryResult = (filteredBySearch ?? [])[0]?.title;
+
+  useEffect(() => {
+    if (!firstHistoryResult?.trim()) return;
+
+    setSearchHistory(firstHistoryResult);
+  }, [searchParams]);
+
+  console.log("TEST", firstHistoryResult);
+  
+
   const filteredJobs = useFilteredJobs(filteredBySearch ?? [], filter);
 
   const { currentPage, setCurrentPage, totalPages, pageData } = usePagination(
@@ -52,7 +67,7 @@ const SearchPage = () => {
   }, [searchParams]);
 
   console.log(filteredJobs);
-  console.log(searchParams)
+  console.log(searchParams);
   console.log(filter);
 
   return (
