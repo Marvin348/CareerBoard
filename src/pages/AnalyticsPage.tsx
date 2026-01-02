@@ -8,6 +8,9 @@ import { fetchJobs } from "@/api/jobs";
 import { Spinner } from "@/components/ui/spinner";
 import TopSearches from "@/components/analytics/TopSearches";
 import { useSearchHistoryStore } from "@/store/searchHistory/useSearchHistoryStore";
+import AnalyticsNotes from "@/components/analytics/AnalyticsNotes";
+import { sliceWithHidden } from "@/utils/sliceWithHidden";
+import ErrorMessage from "@/components/ErrorMessage";
 
 const AnalyticsPage = () => {
   const bookmark = useBookmarkStore((state) => state.bookmark);
@@ -20,17 +23,46 @@ const AnalyticsPage = () => {
     queryFn: fetchJobs,
   });
 
-  const appliedSlug = applied.map((j) => j.slug);
-  const filteredJobs = data?.filter((j) => appliedSlug.includes(j.slug));
-
-  const filteredBookmarks = data?.filter((j) => bookmark.includes(j.slug));
-
   if (isLoading || !data)
     return (
       <div className="flex items-center justify-center h-screen">
         <Spinner className="size-8 text-custom" />
       </div>
     );
+
+  if (error) {
+    return <ErrorMessage />;
+  }
+
+  const appliedSlug = applied.map((j) => j.slug);
+  const filteredAppliedJobs = data?.filter((j) => appliedSlug.includes(j.slug));
+  const appliedSlice = sliceWithHidden(filteredAppliedJobs ?? [], 5);
+
+  const filteredBookmarkJobs = data?.filter((j) => bookmark.includes(j.slug));
+  const bookmarksSlice = sliceWithHidden(filteredBookmarkJobs ?? [], 5);
+
+  const jobWithNotes = data
+    ?.map((j) => {
+      const notesForJob = jobNotes.filter((note) => note.slug === j.slug);
+
+      if (notesForJob.length === 0) {
+        return null;
+      }
+
+      return {
+        slug: j.slug,
+        company_name: j.company_name,
+        location: j.location,
+        title: j.title,
+        notes: notesForJob,
+      };
+    })
+    .filter((j) => j !== null);
+
+  const notesSlice = sliceWithHidden(jobWithNotes, 3);
+
+  console.log(bookmarksSlice);
+  console.log("jobWithNotes", jobWithNotes);
 
   return (
     <>
@@ -42,19 +74,23 @@ const AnalyticsPage = () => {
         />
       </div>
 
-      <div className="mt-12 flex flex-col md:flex-row justify-between gap-6">
+      <section className="mt-12 flex flex-col md:flex-row justify-between gap-6">
         <div className="w-full border p-4 rounded-xl">
-          <AnalyticsJobList data={filteredJobs ?? []} type="applied" />
+          <AnalyticsJobList data={appliedSlice} type="applied" />
         </div>
 
         <div className="w-full border p-4 rounded-xl">
-          <AnalyticsJobList data={filteredBookmarks ?? []} type="bookmarked" />
+          <AnalyticsJobList data={bookmarksSlice} type="bookmarked" />
         </div>
-      </div>
+      </section>
 
-      <div className="mt-6 w-full border p-4 rounded-xl">
-        <TopSearches searchHistory={searchHistory} />
-      </div>
+      <section className="mt-6 w-full border p-4 rounded-xl">
+        <TopSearches searchHistory={searchHistory.slice(0, 5)} />
+      </section>
+
+      <section className="mt-6 w-full border rounded-xl p-4">
+        <AnalyticsNotes data={notesSlice} />
+      </section>
     </>
   );
 };

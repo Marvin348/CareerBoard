@@ -30,7 +30,9 @@ const JobNoteDisplay = ({ selectedNotes }: JobNoteDisplayProps) => {
             </div>
           ))
         ) : (
-          <p className="text-sm text-gray-400">Keine Notizen hinzugefügt</p>
+          <div className="text-sm text-muted-foreground">
+            Keine Notizen vorhanden
+          </div>
         ))}
     </>
   );
