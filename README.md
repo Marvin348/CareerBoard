@@ -1,73 +1,62 @@
-# React + TypeScript + Vite
+# 🧳 CareerBoard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CareerBoard is a small job board application built with React and TypeScript.  
+It allows users to search, filter, bookmark, and track job applications in a clean and responsive UI.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+[Live Demo]()
+_(coming soon)_
 
-## React Compiler
+## 📌 Features
+- 🔍 Job search by title and location
+- 🧩 Advanced filters (job type, experience, etc.)
+- ⭐ Bookmark jobs
+- 📄 Mark jobs as applied
+- 📝 Add notes per job
+- 📊 Analytics overview (bookmarks, applications, notes)
+- 📚 Search history tracking
+- 💾 LocalStorage persistence
+- 📱 Fully responsive (mobile & desktop)
+- 📄 Client-side pagination
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
+- **TypeScript**
+- **React**
+- **Zustand** – global state management
+- **TanStack Query** – data fetching & caching
+- **Tailwind CSS** – utility-first styling
+- **shadcn/ui** – accessible UI components
+- **React Router**
+- **LocalStorage** – persistence layer
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📚 What I Learned
+- Structuring larger React components and pages
+- Separating business logic into reusable hooks
+- Managing complex UI state with Zustand
+- Working with TanStack Query (loading, error, caching)
+- Designing reusable utility functions
+- Thinking in data flows instead of isolated components
+- Working with **optional and composable filters**  
+- Building and using lookup objects / UI maps to avoid conditionals and keep UI logic declarative
+- Understanding different ways data can be “controlled”:
+    - by user interaction (UI state)
+    - by derived business rules (computed data)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Screenshots
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Mobile
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+![Mobile Screenshot](./screenshots/careerboard-mobile.png)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Desktop
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+![Search](./screenshots/careerboard-desktop-search.png)
+![Details](./screenshots/careerboard-desktop-details.png)
+![Analytics](./screenshots/careerboard-desktop-analytics.png)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+
+## 📝 Note
+This project uses a **mocked job data source** to simulate real-world API behavior.  
+The focus is on frontend architecture, state handling, and UI behavior rather than backend integration.

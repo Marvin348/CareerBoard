@@ -30,7 +30,7 @@ const MobileFilter = ({
       ></div>
       <div
         className={`fixed bottom-0 left-0 right-0 p-4 h-140  rounded-t-2xl bg-white overflow-y-auto z-100 transform transition-transform duration-200 ease-in-out ${
-          mobileFilter ? "translate-y-0" : "translate-y-full"
+          mobileFilter ? "translate-y-0 visible" : "translate-y-full invisible"
         }`}
         onClick={(e) => e.stopPropagation()}
       >
