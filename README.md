@@ -46,15 +46,15 @@ _(coming soon)_
 
 ## Screenshots
 
-### Mobile
-
-![Mobile Screenshot](./screenshots/careerboard-mobile.png)
-
 ### Desktop
 
 ![Search](./screenshots/careerboard-desktop-search.png)
 ![Details](./screenshots/careerboard-desktop-details.png)
 ![Analytics](./screenshots/careerboard-desktop-analytics.png)
+
+### Mobile
+
+![Mobile Screenshot](./screenshots/careerboard-mobile.png)
 
 
 ## 📝 Note
