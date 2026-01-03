@@ -28,7 +28,6 @@ const JobCard = ({ job, variant }: JobCardProps) => {
       </div>
 
       <Link to={`/job-details/${slug}`} className="flex-1 min-w-0">
-        {/* <div className="flex-1 min-w-0"> */}
         <h3
           className={`font-bold line-clamp-3 ${
             variant === "details" ? "text-2xl" : ""
@@ -59,8 +58,6 @@ const JobCard = ({ job, variant }: JobCardProps) => {
             <ChevronsRight className="text-blue-800 size-5 " /> Schnellbewerbung
           </p>
         )}
-
-        {/* </div> */}
       </Link>
 
       <Button

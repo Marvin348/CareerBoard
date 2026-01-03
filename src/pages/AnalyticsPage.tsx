@@ -61,9 +61,6 @@ const AnalyticsPage = () => {
 
   const notesSlice = sliceWithHidden(jobWithNotes, 3);
 
-  console.log(bookmarksSlice);
-  console.log("jobWithNotes", jobWithNotes);
-
   return (
     <>
       <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">

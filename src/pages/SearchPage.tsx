@@ -53,11 +53,6 @@ const SearchPage = () => {
     setCurrentPage(1);
   }, [searchParams]);
 
-  console.log("firstHistoryResult", firstHistoryResult);
-  console.log(filteredJobs);
-  console.log(searchParams);
-  console.log("filter", filter);
-
   if (isLoading || !data)
     return (
       <div className="flex flex-1 items-center justify-center">

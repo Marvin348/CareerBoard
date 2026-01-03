@@ -13,8 +13,6 @@ const JobActions = ({ onOpenNote, job }: JobActionsProps) => {
   const apply = useAppliedStore((state) => state.apply);
 
   const isApplied = applied.some(({ slug }) => slug === job.slug);
-  
-  console.log(isApplied)
 
   return (
     <>

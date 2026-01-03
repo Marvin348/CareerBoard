@@ -9,6 +9,7 @@ type AnalyticsNoteCardProps = {
 };
 const AnalyticsNoteCard = ({ notes, onRemove }: AnalyticsNoteCardProps) => {
   const { createdAt, note } = notes;
+
   return (
     <>
       <div>

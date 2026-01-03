@@ -9,6 +9,7 @@ type AnalyticsJobCardProps = {
 
 const AnalyticsJobCard = ({ job, onRemove }: AnalyticsJobCardProps) => {
   const { title, location } = job;
+
   return (
     <>
       <div className="flex items-center justify-center size-12 bg-gray-100 rounded-md">

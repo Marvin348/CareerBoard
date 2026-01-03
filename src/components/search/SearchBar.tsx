@@ -24,7 +24,7 @@ const SearchBar = () => {
         <input
           type="text"
           className="border border-gray-600 rounded-full w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
-          outline-none"
+          outline-none focus:border-transparent"
           placeholder="Jobtitel, Firma oder Keywords"
           value={jobInput}
           onChange={(e) => setJobInput(e.target.value)}
@@ -48,7 +48,7 @@ const SearchBar = () => {
         <input
           type="text"
           className="border border-gray-600 rounded-full w-full px-10 p-2 focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-0
-          outline-none"
+          outline-none focus:border-transparent"
           placeholder="Standort"
           value={locationInput}
           onChange={(e) => setLocationInput(e.target.value)}

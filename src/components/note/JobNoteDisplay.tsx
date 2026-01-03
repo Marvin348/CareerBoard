@@ -9,8 +9,6 @@ type JobNoteDisplayProps = {
 const JobNoteDisplay = ({ selectedNotes }: JobNoteDisplayProps) => {
   const [isOpen, setIsOpen] = useState(false);
 
-  console.log(selectedNotes);
-
   return (
     <>
       <button
