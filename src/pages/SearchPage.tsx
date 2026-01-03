@@ -13,6 +13,9 @@ import { useFilteredJobs } from "@/hooks/useFilteredJobs";
 import ActiveFiltersBar from "@/components/filter/ActiveFiltersBar";
 import MobileFilter from "@/components/filter/MobileFilter";
 import { useSearchHistoryStore } from "@/store/searchHistory/useSearchHistoryStore";
+import { Spinner } from "@/components/ui/spinner";
+import ErrorMessage from "@/components/ErrorMessage";
+import { useSearchJobs } from "@/hooks/useSearchJobs";
 
 const SearchPage = () => {
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
@@ -28,51 +31,47 @@ const SearchPage = () => {
     queryFn: fetchJobs,
   });
 
-  const jobQuery = searchParams?.job.toLowerCase() ?? "";
-  const locationQuery = searchParams?.location.toLowerCase() ?? "";
+  const searchedJobs = useSearchJobs(data ?? [], searchParams);
+  const filteredJobs = useFilteredJobs(searchedJobs, filter);
 
-  const filteredBySearch = data?.filter((job) => {
-    if (!searchParams.job && !searchParams.location) return true;
-
-    const matchesJob =
-      job.title.toLowerCase().includes(jobQuery) ||
-      job.company_name.toLocaleLowerCase().includes(jobQuery) ||
-      job.slug.toLowerCase().includes(jobQuery);
-
-    const matchesLocation =
-      !locationQuery || job.location.toLowerCase().includes(locationQuery);
-
-    return matchesJob && matchesLocation;
-  });
-
-  const firstHistoryResult = (filteredBySearch ?? [])[0]?.title;
-
+  const firstHistoryResult = searchedJobs[0]?.title;
   useEffect(() => {
     if (!firstHistoryResult?.trim()) return;
 
     setSearchHistory(firstHistoryResult);
   }, [searchParams]);
 
-  console.log("TEST", firstHistoryResult);
-  
-
-  const filteredJobs = useFilteredJobs(filteredBySearch ?? [], filter);
-
   const { currentPage, setCurrentPage, totalPages, pageData } = usePagination(
     filteredJobs ?? []
   );
 
   useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [currentPage]);
+
+  useEffect(() => {
     setCurrentPage(1);
   }, [searchParams]);
 
+  console.log("firstHistoryResult", firstHistoryResult);
   console.log(filteredJobs);
   console.log(searchParams);
-  console.log(filter);
+  console.log("filter", filter);
+
+  if (isLoading || !data)
+    return (
+      <div className="flex flex-1 items-center justify-center">
+        <Spinner className="size-8 text-custom" />
+      </div>
+    );
+
+  if (error) {
+    return <ErrorMessage />;
+  }
 
   return (
     <>
-      <section className="mt-10 max-w-lg mx-auto">
+      <section className="mt-10 w-full max-w-lg mx-auto">
         <SearchBar />
       </section>
 
@@ -83,7 +82,7 @@ const SearchPage = () => {
           </aside>
 
           <div className="w-full">
-            <div className="mb-4 overflow-x-auto no-scrollbar">
+            <div className="mb-4">
               <ActiveFiltersBar
                 filter={filter}
                 onOpen={() => setMobileFilterOpen(true)}

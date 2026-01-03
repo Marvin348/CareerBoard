@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-type SearchParams = {
+export type SearchParams = {
   job: string;
   location: string;
 };

@@ -25,7 +25,7 @@ const AnalyticsPage = () => {
 
   if (isLoading || !data)
     return (
-      <div className="flex items-center justify-center h-screen">
+      <div className="flex flex-1 items-center justify-center">
         <Spinner className="size-8 text-custom" />
       </div>
     );
@@ -88,7 +88,7 @@ const AnalyticsPage = () => {
         <TopSearches searchHistory={searchHistory.slice(0, 5)} />
       </section>
 
-      <section className="mt-6 w-full border rounded-xl p-4">
+      <section className="mt-6 w-full border rounded-xl p-4 mb-4">
         <AnalyticsNotes data={notesSlice} />
       </section>
     </>

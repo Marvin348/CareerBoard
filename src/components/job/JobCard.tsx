@@ -66,13 +66,14 @@ const JobCard = ({ job, variant }: JobCardProps) => {
       <Button
         onClick={() => toggleBookmark(slug)}
         variant="outline"
-        className={`shrink-0 rounded-full ${
+        className={`shrink-0 rounded-full size-9 sm:w-auto ${
           isBookmarked ? "bg-custom hover:bg-custom/95 border-transparent" : ""
         }`}
       >
-        <div className={`hidden sm:block ${isBookmarked && "text-white"}`}>
+        <span className={`hidden sm:block ${isBookmarked && "text-white"}`}>
           {bookmarkLabel}
-        </div>
+        </span>
+
         <Bookmark className={`${isBookmarked ? "text-white" : ""}`} />
       </Button>
     </article>

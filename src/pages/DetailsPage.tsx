@@ -9,11 +9,11 @@ import { useState } from "react";
 import { useNotesStore } from "@/store/notes/useNotesStore";
 import JobNoteDisplay from "@/components/note/JobNoteDisplay";
 import JobActions from "@/components/job/JobActions";
+import ErrorMessage from "@/components/ErrorMessage";
 
 const DetailsPage = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const jobNotes = useNotesStore((state) => state.jobNotes);
-
 
   const { slug } = useParams();
 
@@ -25,20 +25,20 @@ const DetailsPage = () => {
 
   if (isLoading || !data)
     return (
-      <div className="flex items-center justify-center">
-        <Spinner className="size-8" />
+      <div className="flex flex-1 items-center justify-center">
+        <Spinner className="size-8 text-custom" />
       </div>
     );
 
-  const selectedNotes = jobNotes.filter((n) => n.slug === slug) ?? [];
+  if (error) {
+    return <ErrorMessage />;
+  }
 
-  // console.log(slug);
-  // console.log(data);
-  // console.log(jobNotes);
+  const selectedNotes = jobNotes.filter((n) => n.slug === slug) ?? [];
 
 
   return (
-    <div>
+    <>
       {isModalOpen && (
         <JobNoteModal
           jobSlug={data.slug}
@@ -46,24 +46,21 @@ const DetailsPage = () => {
         />
       )}
 
-      <div className="my-6 ">
+      <section className="my-6 ">
         <div>{data && <JobCard job={data} variant="details" />}</div>
         <div className="w-full sm:max-w-110 mt-4 flex flex-col sm:flex-row  gap-4">
-          <JobActions
-            onOpenNote={() => setIsModalOpen(true)}
-            job={data}
-          />
+          <JobActions onOpenNote={() => setIsModalOpen(true)} job={data} />
         </div>
-      </div>
+      </section>
 
       <div>
         <JobNoteDisplay selectedNotes={selectedNotes} />
       </div>
 
-      <div className="my-8">
+      <section className="my-8">
         <JobInfo job={data} />
-      </div>
-    </div>
+      </section>
+    </>
   );
 };
 export default DetailsPage;
