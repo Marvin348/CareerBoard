@@ -40,24 +40,3 @@ export const fetchJobSlug = async (slug: string): Promise<Job> => {
   return job;
 };
 
-// export const fetchJobs = async (): Promise<Job[]> => {
-//   const res = await fetch(JOB_URL);
-//   if (!res.ok) {
-//     throw new Error("Failed to fetch jobs");
-//   }
-
-//   const data = await res.json();
-//   return data.data;
-// };
-
-// export const fetchJobSlug = async (slug: string | undefined): Promise<Job> => {
-//   if (!slug) throw new Error("Slug is required");
-
-//   const res = await fetch(`${JOB_URL}/${slug}`);
-//   if (!res.ok) {
-//     throw new Error("Faild to fetch slug");
-//   }
-
-//   const data = await res.json();
-//   return data.data;
-// };
