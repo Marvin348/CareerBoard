@@ -5,8 +5,7 @@ It allows users to search, filter, bookmark, and track job applications in a cle
 
 
 ## 🚀 Live Demo
-[Live Demo]()
-_(coming soon)_
+[Live Demo](https://home-5019466873.app-ionos.space/)
 
 ## 📌 Features
 - 🔍 Job search by title and location
